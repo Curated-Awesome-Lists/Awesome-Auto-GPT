@@ -187,6 +187,7 @@ Auto-GPT is a pioneering open-source project designed to demonstrate the power o
 - [Auto-GPT Alternatives - Page 2 | AlternativeTo](https://alternativeto.net/software/auto-gpt/?p=2) - Find alternative options to Auto-GPT such as AgentGPT, Faraday.dev, and GPT Engineer. This crowd-sourced list contains more than 10 similar apps for web-based, self-hosted, Mac, Windows, and more.
 - [Godmode - Product Information, Latest Updates, and Reviews](https://www.producthunt.com/products/godmode-2) - Explore Godmode, an interface that allows anyone to start playing with AI agents, including AutoGPT. It provides a browser-based experience for easier interaction.
 - [AgentGPT vs. Godmode Comparison](https://sourceforge.net/software/compare/AgentGPT-vs-Godmode/) - Compare AgentGPT and Godmode with this helpful comparison chart. Assess their price, features, and reviews to make an informed choice.
+- [ReMynd](https://remyndai.com): macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 ## Conferences & Events
 
